@@ -18,7 +18,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 @CrossOrigin(origins = "*")
 @RestController
 @RequestMapping("/api")
-public class Controller {
+public class CalculationController {
     
     @Autowired
     private CalculationService service;
